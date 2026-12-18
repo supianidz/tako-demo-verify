@@ -290,7 +290,7 @@ func getDiagnostics(r *http.Request) DiagnosticsData {
 	}
 
 	return DiagnosticsData{
-		AppVersion:    "v1.1.2-push",
+		AppVersion:    "v1.1.3-notag",
 		Hostname:      hostname,
 		HostHeader:    r.Host,
 		Proto:         proto,
